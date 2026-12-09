@@ -44,7 +44,7 @@ public class StorageService {
         allSearchable.addAll(storageArticles.values());
         return allSearchable;
     }
-    //
+    //TEST
     public Map<UUID, Product> getStorageProducts() {
         return storageProducts;
     }
