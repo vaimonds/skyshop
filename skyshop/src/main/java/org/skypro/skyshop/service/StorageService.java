@@ -52,4 +52,8 @@ public class StorageService {
     public Map<UUID, Article> getStorageArticles() {
         return  storageArticles;
     }
+
+    public Optional<Product> getProductById(UUID id) {
+        return Optional.ofNullable(storageProducts.get(id));
+    }
 }
